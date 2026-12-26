@@ -107,7 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
     fileInfo.className = 'tool-result-card';
     fileInfo.innerHTML = `
       <div class="tool-header">
-        <h3>📄 ${sourceName}</h3>
+        <h3></h3>
         <span class="tool-badge">${parsed.totalLines} lines</span>
       </div>
       <div class="tool-specs">
@@ -115,6 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="tool-spec"><strong>Operations detected:</strong> ${parsed.operations.length}</span>
       </div>
     `;
+    fileInfo.querySelector('h3').textContent = `📄 ${sourceName}`;
     resultsDetail.appendChild(fileInfo);
 
     // Each tool result
